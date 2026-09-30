@@ -14,3 +14,5 @@ Floating Solar · Kadana Dam · 110 MW | https://vikas-visilean.github.io/ntpc-b
 Adoption tracker | https://vikas-visilean.github.io/ntpc-block8-mis-dashboard/adoption/
 
 User Updates report | https://vikas-visilean.github.io/ntpc-block8-mis-dashboard/updates/
+
+ABREL Talaja 83.7 MW  | https://vikas-visilean.github.io/ntpc-block8-mis-dashboard/talaja/
